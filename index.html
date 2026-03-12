@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>橙子的世界 | Orange World</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 英雄区域 -->
+    <header class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-emoji">🍊</div>
+            <h1>橙子的世界</h1>
+            <p class="hero-subtitle">阳光 • 活力 • 健康</p>
+            <p class="hero-desc">探索这种充满活力的柑橘类水果</p>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,64 C480,160 960,0 1440,64 L1440,120 L0,120 Z" fill="#fff"/>
+            </svg>
+        </div>
+    </header>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="#intro">介绍</a></li>
+            <li><a href="#nutrition">营养</a></li>
+            <li><a href="#benefits">益处</a></li>
+            <li><a href="#varieties">品种</a></li>
+            <li><a href="#recipes">食谱</a></li>
+            <li><a href="#facts">趣闻</a></li>
+        </ul>
+    </nav>
+
+    <!-- 主要内容区 - 瀑布流布局 -->
+    <main class="container">
+        <div class="masonry-grid">
+            <!-- 介绍卡片 -->
+            <article class="card card-large card-intro" id="intro">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1547514701-42782101795e?w=800&h=600&fit=crop" alt="新鲜橙子" loading="lazy">
+                    <div class="image-overlay"></div>
+                </div>
+                <div class="card-content">
+                    <h2>🌿 橙子介绍</h2>
+                    <p>橙子（学名：Citrus × sinensis）是芸香科柑橘属植物，是全球最受欢迎的水果之一。它起源于中国南部和东南亚地区，已有超过 4000 年的栽培历史。</p>
+                    <p>橙子树是常绿小乔木，可高达 10 米。果实呈圆形或椭圆形，果皮橙黄色，果肉多汁，味道酸甜适中。橙子富含维生素 C、膳食纤维和多种抗氧化物质，是健康饮食的理想选择。</p>
+                    <p>全球每年橙子产量超过 7500 万吨，巴西、美国、中国、印度和墨西哥是主要生产国。橙子不仅可以直接食用，还广泛用于果汁、果酱、甜点等多种食品加工。</p>
+                </div>
+            </article>
+
+            <!-- 营养价值卡片 -->
+            <article class="card card-medium card-nutrition" id="nutrition">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9db85b0?w=600&h=500&fit=crop" alt="橙子切片" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <h2>💪 营养价值</h2>
+                    <p>橙子是营养密集型水果，每 100 克果肉含有：</p>
+                    <ul class="nutrition-list">
+                        <li><span class="nutri-icon">🍊</span> <strong>维生素 C：</strong>53.2mg (89% DV)</li>
+                        <li><span class="nutri-icon">💧</span> <strong>水分：</strong>86.75g</li>
+                        <li><span class="nutri-icon">🌾</span> <strong>碳水化合物：</strong>11.75g</li>
+                        <li><span class="nutri-icon">🥗</span> <strong>膳食纤维：</strong>2.4g</li>
+                        <li><span class="nutri-icon">🍬</span> <strong>天然糖分：</strong>9.35g</li>
+                        <li><span class="nutri-icon">🥚</span> <strong>蛋白质：</strong>0.94g</li>
+                        <li><span class="nutri-icon">🧈</span> <strong>脂肪：</strong>0.12g</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- 营养成分表 -->
+            <article class="card card-nutrition-table">
+                <div class="card-content">
+                    <h3>📊 详细营养成分</h3>
+                    <table class="nutrition-table">
+                        <tr><td>热量</td><td>47 大卡</td></tr>
+                        <tr><td>碳水化合物</td><td>11.75g</td></tr>
+                        <tr><td>蛋白质</td><td>0.94g</td></tr>
+                        <tr><td>脂肪</td><td>0.12g</td></tr>
+                        <tr><td>膳食纤维</td><td>2.4g</td></tr>
+                        <tr><td>维生素 C</td><td>53.2mg</td></tr>
+                        <tr><td>维生素 A</td><td>225 IU</td></tr>
+                        <tr><td>维生素 B1</td><td>0.087mg</td></tr>
+                        <tr><td>维生素 B6</td><td>0.06mg</td></tr>
+                        <tr><td>叶酸</td><td>30μg</td></tr>
+                        <tr><td>钾</td><td>181mg</td></tr>
+                        <tr><td>钙</td><td>40mg</td></tr>
+                        <tr><td>镁</td><td>10mg</td></tr>
+                    </table>
+                </div>
+            </article>
+
+            <!-- 健康益处卡片 -->
+            <article class="card card-large card-benefits" id="benefits">
+                <div class="card-content">
+                    <h2>🏥 健康益处</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-item">
+                            <div class="benefit-icon">❤️</div>
+                            <h4>心脏健康</h4>
+                            <p>橙皮苷和 hesperidin 等黄酮类化合物有助于降低血压，改善血管功能，减少心血管疾病风险</p>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">🛡️</div>
+                            <h4>增强免疫</h4>
+                            <p>丰富的维生素 C 刺激白细胞产生，增强免疫系统功能，帮助抵抗感冒和感染</p>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">✨</div>
+                            <h4>抗氧化</h4>
+                            <p>类胡萝卜素、维生素 C 和多酚类物质具有强大的抗氧化作用，延缓衰老，预防慢性疾病</p>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">🦴</div>
+                            <h4>骨骼健康</h4>
+                            <p>维生素 C 促进胶原蛋白合成，钙和镁支持骨骼强度，预防骨质疏松</p>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">👁️</div>
+                            <h4>视力保护</h4>
+                            <p>维生素 A、叶黄素和玉米黄质保护视网膜，预防黄斑变性和白内障</p>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon">🧠</div>
+                            <h4>大脑功能</h4>
+                            <p>叶酸和维生素 B6 支持神经系统健康，改善认知功能，降低神经退行性疾病风险</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 品种卡片 -->
+            <article class="card card-medium card-varieties" id="varieties">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1582281986253-e37977b8192f?w=600&h=500&fit=crop" alt="橙子品种" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <h2>🍊 主要品种</h2>
+                    <div class="varieties-list">
+                        <div class="variety-item">
+                            <h4>脐橙 (Navel Orange)</h4>
+                            <p>无籽，易剥皮，甜度高，冬季最佳</p>
+                        </div>
+                        <div class="variety-item">
+                            <h4>血橙 (Blood Orange)</h4>
+                            <p>果肉呈深红色，富含花青素，味道独特</p>
+                        </div>
+                        <div class="variety-item">
+                            <h4>瓦伦西亚橙 (Valencia)</h4>
+                            <p>多汁，适合榨汁，夏季成熟</p>
+                        </div>
+                        <div class="variety-item">
+                            <h4>冰糖橙</h4>
+                            <p>中国特产，甜如冰糖，皮薄肉厚</p>
+                        </div>
+                        <div class="variety-item">
+                            <h4>褚橙</h4>
+                            <p>云南特产，口感细腻，甜酸适中</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 产地卡片 -->
+            <article class="card">
+                <div class="card-content">
+                    <h3>🌍 主要产地</h3>
+                    <ul class="origin-list">
+                        <li>🇧🇷 巴西 - 全球最大生产国</li>
+                        <li>🇺🇸 美国 - 佛罗里达、加利福尼亚</li>
+                        <li>🇨🇳 中国 - 江西、湖南、四川</li>
+                        <li>🇮🇳 印度 - 亚洲第二大生产国</li>
+                        <li>🇲🇽 墨西哥 - 北美重要供应地</li>
+                        <li>🇪🇸 西班牙 - 欧洲最大生产国</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- 食谱卡片 -->
+            <article class="card card-large card-recipes" id="recipes">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1621955964444-49514c7cc1f3?w=800&h=500&fit=crop" alt="橙子美食" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <h2>🍽️ 美味食谱</h2>
+                    <div class="recipes-grid">
+                        <div class="recipe-item">
+                            <span class="recipe-icon">🥤</span>
+                            <h4>鲜榨橙汁</h4>
+                            <p>新鲜橙子榨汁，可加少许蜂蜜和冰块</p>
+                        </div>
+                        <div class="recipe-item">
+                            <span class="recipe-icon">🥗</span>
+                            <h4>橙子沙拉</h4>
+                            <p>橙肉 + 生菜 + 坚果 + 橄榄油醋汁</p>
+                        </div>
+                        <div class="recipe-item">
+                            <span class="recipe-icon">🍰</span>
+                            <h4>香橙蛋糕</h4>
+                            <p>橙皮屑和橙汁加入蛋糕面糊，清香可口</p>
+                        </div>
+                        <div class="recipe-item">
+                            <span class="recipe-icon">🍖</span>
+                            <h4>橙香鸭</h4>
+                            <p>经典法式料理，橙汁配鸭肉，酸甜开胃</p>
+                        </div>
+                        <div class="recipe-item">
+                            <span class="recipe-icon">🍯</span>
+                            <h4>橙子果酱</h4>
+                            <p>橙肉 + 糖 + 柠檬汁，慢火熬制</p>
+                        </div>
+                        <div class="recipe-item">
+                            <span class="recipe-icon">🍨</span>
+                            <h4>橙子雪葩</h4>
+                            <p>橙汁 + 糖 + 水，冷冻搅拌成冰沙</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 挑选技巧卡片 -->
+            <article class="card card-medium">
+                <div class="card-content">
+                    <h3>✅ 挑选技巧</h3>
+                    <ul class="tips-list">
+                        <li><strong>看颜色：</strong>选择橙黄色鲜艳、色泽均匀的</li>
+                        <li><strong>摸表皮：</strong>表皮光滑、有弹性、不软塌</li>
+                        <li><strong>掂重量：</strong>同样大小选较重的，水分更足</li>
+                        <li><strong>闻香气：</strong>有清新橙香的更新鲜</li>
+                        <li><strong>看脐部：</strong>脐橙选脐部小的，皮更薄</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- 储存方法卡片 -->
+            <article class="card">
+                <div class="card-content">
+                    <h3>📦 储存方法</h3>
+                    <ul class="storage-list">
+                        <li>室温可保存 1-2 周</li>
+                        <li>冰箱冷藏可保存 3-4 周</li>
+                        <li>榨汁后冷冻可保存 3 个月</li>
+                        <li>避免与苹果、香蕉放在一起</li>
+                        <li>保持干燥通风</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- 有趣事实卡片 -->
+            <article class="card card-large card-facts" id="facts">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1557800636-894a64c1696f?w=800&h=500&fit=crop" alt="橙子趣闻" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <h2>🎯 有趣事实</h2>
+                    <div class="facts-grid">
+                        <div class="fact-item">
+                            <span class="fact-number">1</span>
+                            <p>橙子的颜色其实是叶绿素和类胡萝卜素共同作用的结果</p>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-number">2</span>
+                            <p>一个橙子可以提供人体每日所需维生素 C 的 100% 以上</p>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-number">3</span>
+                            <p>橙子树可以存活 50 年以上，有些甚至超过 100 年</p>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-number">4</span>
+                            <p>巴西每年生产约 3500 万吨橙子，占全球产量的 30%</p>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-number">5</span>
+                            <p>橙皮含有比果肉更多的抗氧化物质，可以用来制作陈皮</p>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-number">6</span>
+                            <p>佛罗里达州的奥兰多 (Orlando) 名字就来源于橙子</p>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-number">7</span>
+                            <p>古代中国，橙子是皇室贡品，象征吉祥如意</p>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-number">8</span>
+                            <p>橙花精油是世界上最昂贵的精油之一</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 文化卡片 -->
+            <article class="card card-medium">
+                <div class="card-content">
+                    <h3>🎨 文化象征</h3>
+                    <ul class="culture-list">
+                        <li>🇨🇳 中国：橙子谐音"成"，象征成功和吉祥</li>
+                        <li>🇨🇳 春节：橙子是传统年货，寓意大吉大利</li>
+                        <li>🇺🇸 美国：加州橙花节庆祝橙子丰收</li>
+                        <li>🇮🇹 意大利：西西里血橙节展示特色品种</li>
+                        <li>🇯🇵 日本：橙子 (みかん) 是冬季代表性水果</li>
+                    </ul>
+                </div>
+            </article>
+
+            <!-- 注意事项卡片 -->
+            <article class="card card-warning">
+                <div class="card-content">
+                    <h3>⚠️ 注意事项</h3>
+                    <ul class="warning-list">
+                        <li>胃酸过多者不宜空腹食用</li>
+                        <li>糖尿病患者需控制摄入量</li>
+                        <li>服药期间请咨询医生（可能影响药物代谢）</li>
+                        <li>橙汁可能腐蚀牙釉质，饮用后建议漱口</li>
+                        <li>每天 1-2 个为宜，过量可能引起腹泻</li>
+                    </ul>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-emoji">🍊</div>
+            <p>橙子的世界 | Orange World</p>
+            <p class="footer-desc">让生活充满阳光与活力</p>
+            <div class="footer-links">
+                <a href="#intro">介绍</a>
+                <a href="#nutrition">营养</a>
+                <a href="#varieties">品种</a>
+                <a href="#recipes">食谱</a>
+            </div>
+            <p class="footer-copy">© 2026 Orange World. Made with ❤️</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
